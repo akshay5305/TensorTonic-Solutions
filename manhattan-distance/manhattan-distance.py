@@ -19,12 +19,6 @@ def manhattan_distance(x: list, y: list) -> float:
 
     # way 3: using np directly
     return np.sum(abs(np.array(x)-np.array(y)))
-  
-    
-    
-    
-    
-
     
             
     pass
